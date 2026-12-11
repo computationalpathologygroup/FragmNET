@@ -1,0 +1,21 @@
+data/**
+output/**
+!data/**/
+!output/**/
+!**/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Image and table formats
+*.tif
+*.tiff
+*.png
+*.csv
+*.xlsx
+
+# Logs and secrets
+*.out
+.env

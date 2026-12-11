@@ -1,0 +1,16 @@
+# Python dependencies (from PyPI)
+numpy
+scipy
+pandas
+openpyxl          # reads the --region_list Excel file in crop_fragments.py
+opencv-python
+scikit-image
+matplotlib
+joblib
+tqdm
+
+# Only for running the tests
+pytest
+
+# Not installed by this file (needs extra setup, see README):
+#   wholeslidedata   with the ASAP backend; reads slides/masks and writes fragment masks and crops
