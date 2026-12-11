@@ -1,4 +1,4 @@
-# FragmNET: fragment-level prostate cancer classification in TURP slides
+# FragmNET: Prostate cancer prediction on TURP tissue fragments
 
 FragmNET classifies the individual tissue fragments on TURP whole-slide images (WSIs) as
 benign or malignant and derives a slide-level prediction from them. It accompanies the paper
