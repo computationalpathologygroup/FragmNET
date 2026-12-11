@@ -1,13 +1,20 @@
-# FragmNET: tissue fragment separation
+# FragmNET: fragment-level prostate cancer classification in TURP slides
 
-Pre-processing code that splits the tissue on a whole-slide image (WSI) into individual
-fragments (e.g. TURP chips), saves each fragment as its own mask, and crops the H&E image
-to each fragment.
+FragmNET classifies the individual tissue fragments (chips) on transurethral resection of the
+prostate (TURP) whole-slide images (WSIs) as benign or malignant, and derives a slide-level
+prediction from the fragment-level predictions. It accompanies the paper
+*Deep Learning for Fragment-Level Prostate Cancer Prediction in TURP Slides*.
+
+A TURP slide contains many separate fragments, so the first step is to find them. **This
+repository currently contains that pre-processing part**: it splits the tissue on a WSI into
+individual fragments, saves each fragment as its own mask, and crops the H&E image to each
+fragment. The resulting fragment crops are the input for the classification models.
 
 ```
 tissue mask ──► 1. sweep_watershed_params ──► best parameters per slide (CSV)
                 2. separate_fragments     ──► one mask per fragment  <slide_id>_r<i>.tif
                 3. crop_fragments         ──► image crop per fragment
+                                               └─► fragment-level classification
 ```
 
 ## Repository layout
