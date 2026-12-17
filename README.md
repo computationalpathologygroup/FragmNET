@@ -62,11 +62,11 @@ Configuration files for the fragment-level classification pipeline, to be used w
 
 | File | Step |
 |---|---|
-| `configs/region_extraction.yaml` | 1. Extract regions from the slides (tissue segmentation and tiling) |
+| `configs/region_extraction.yaml` | 1. Extract regions from the slides (tiling) |
 | `configs/feature_extraction.yaml` | 2. Extract patch features with a frozen patch encoder |
 | `configs/train_default.yaml` | 3. Default training settings (base config) |
 | `configs/train_kfold.yaml` | 3. Cross-validation training; overrides `train_default.yaml` |
 
 ## Note
 
-Do not commit patient data, slides or label images. `data/` and `output/` are git-ignored.
+Do not commit patient data, slides, or label images. `data/` and `output/` are git-ignored.
