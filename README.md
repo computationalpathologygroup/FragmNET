@@ -41,11 +41,6 @@ python src/crop_fragments.py --wsi_dir data/slides \
 
 Use `--help` on any script for all options.
 
-## Tests 
-
-```bash
-pytest tests
-```
 ## Patch encoders
 
 **Prost40M** (Grisi et al.)
@@ -56,21 +51,21 @@ pytest tests
 - Weights: not publicly available
 - Paper: https://doi.org/10.1016/j.media.2025.103663
 
-**H-ViT**
-- Code: https://github.com/computationalpathologygroup/hvit
+## Code
 
+**H-ViT**: https://github.com/computationalpathologygroup/hvit
 
-# Configs
+## Configs
 
-Configuration files for the fragment-level classification pipeline. They are meant to be used
-with the [H-ViT code](https://github.com/computationalpathologygroup/hvit).
+Configuration files for the fragment-level classification pipeline, to be used with the
+[H-ViT code](https://github.com/computationalpathologygroup/hvit).
 
 | File | Step |
 |---|---|
-| `region_extraction.yaml` | 1. Extract regions from the slides (tissue segmentation and tiling) |
-| `feature_extraction.yaml` | 2. Extract patch features with a frozen patch encoder |
-| `train_default.yaml` | 3. Default training settings (base config) |
-| `train_kfold.yaml` | 3. Cross-validation training; overrides `train_default.yaml` |
+| `configs/region_extraction.yaml` | 1. Extract regions from the slides (tissue segmentation and tiling) |
+| `configs/feature_extraction.yaml` | 2. Extract patch features with a frozen patch encoder |
+| `configs/train_default.yaml` | 3. Default training settings (base config) |
+| `configs/train_kfold.yaml` | 3. Cross-validation training; overrides `train_default.yaml` |
 
 ## Note
 
