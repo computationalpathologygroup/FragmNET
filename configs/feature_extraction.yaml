@@ -1,0 +1,39 @@
+region_dir: 
+
+csv: '' # path to the .csv file containing slide paths
+patch_dir: '' # region extraction output
+backend: "asap"
+
+output_dir: 'output'
+experiment_name: 'feature_extraction'
+resume: False
+
+fold:
+slide_list:
+
+region_size: 2048
+patch_size: 256
+mini_patch_size: 16  # 16 for Biops3M, 14 for Prost40M
+
+format: 'jpg'
+level: 'local'
+save_region_features: False
+num_workers: 8
+
+pretrain_vit_patch: ''  # path to the patch encoder weights. Prost40M: https://huggingface.co/waticlems/Prost40M ; Biops3M: weights not public
+pretrain_vit_region:  # path to the region-level ViT weights, if pretrained
+img_size_pretrained:
+
+wandb:
+  enable: False
+  project: ''
+  username: ''
+  exp_name: '${experiment_name}'
+  tags: ['fragment_hvit','feature_ex', '${level}', '${region_size}']
+  dir: '/home/user/'
+  group:
+  resume_id:
+
+hydra:
+  run:
+    dir: /tmp/hydra_output
