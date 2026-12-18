@@ -48,15 +48,12 @@ Use `--help` on any script for all options.
 - Paper: https://doi.org/10.1038/s41698-026-01751-0
 
 **Biops3M** (Grisi et al.)
-- Weights: not publicly available
 - Paper: https://doi.org/10.1016/j.media.2025.103663
 
 ## Code
-
 **H-ViT**: https://github.com/computationalpathologygroup/hvit
 
 ## Configs
-
 Configuration files for the fragment-level classification pipeline, to be used with the
 [H-ViT code](https://github.com/computationalpathologygroup/hvit).
 
@@ -68,5 +65,4 @@ Configuration files for the fragment-level classification pipeline, to be used w
 | `configs/train_kfold.yaml` | 3. Cross-validation training; overrides `train_default.yaml` |
 
 ## Note
-
-Do not commit patient data, slides, or label images. `data/` and `output/` are git-ignored.
+ `data/` and `output/` are git-ignored.
